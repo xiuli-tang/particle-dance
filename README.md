@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# 🌌 Particle Dance
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive particle system built with React and Three.js, featuring gesture control.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- **🎨 Multiple Particle Patterns**: Sphere, Spiral, Wave, Heart, Cube
+- **✋ Gesture Control**: Control particle expansion and contraction with hand movements via camera
+- **🎯 Real-time Parameter Adjustment**: Color, size, and animation speed can be adjusted in real-time
+- **💫 Smooth Animations**: High-performance 3D rendering powered by Three.js
+- **📱 Responsive Design**: Adapts to different screen sizes
 
-### `npm start`
+## 🚀 Quick Start
 
-Runs the app in the development mode.\
+### Requirements
+- Node.js 14+
+- Modern browser with WebGL support
+
+### Installation
+```bash
+npm install
+```
+
+### Start Development Server
+```bash
+npm start
+```
+
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Build for Production
+```bash
+npm run build
+```
 
-### `npm test`
+## 🎮 How to Use
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Camera Permission**: Allow camera access on first visit (for gesture detection)
+2. **Basic Controls**:
+   - Top-right play/pause button: Control animation playback
+   - Top-right menu button: Toggle control panel
 
-### `npm run build`
+3. **Gesture Interaction**:
+   - Move hand closer to camera to contract particles
+   - Move hand away from camera to expand particles
+   - System detects light changes in real-time and converts them to particle animations
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+4. **Customization** (via right control panel):
+   - 🎨 **Particle Color**: Choose your favorite color
+   - 📏 **Particle Size**: Adjust particle display size
+   - ⚡ **Animation Speed**: Control rotation and animation speed
+   - ✨ **Particle Pattern**: Select different geometric shapes
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React 19** - UI framework
+- **Three.js** - 3D graphics rendering library
+- **Lucide React** - Icon library
+- **CSS-in-JS** - Styling
+- **MediaDevices API** - Camera access
 
-### `npm run eject`
+## 📁 Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+src/
+├── App.js              # Main app component (core particle system logic)
+├── App.css             # Application styles
+├── index.js            # App entry point
+└── ...                 # Other standard React files
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🎯 Core Features
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Particle Pattern Algorithms
+- **Sphere**: Uniform distribution using spherical coordinates
+- **Spiral**: Parametric equation-based spiral shape
+- **Wave**: Sine wave arrangement
+- **Heart**: Classic heart function parametric equation
+- **Cube**: Random distribution within cubic space
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Gesture Detection Principle
+Analyzes brightness from camera-captured images, mapping light changes to:
+- Palm distance parameter (controls particle scaling)
+- Explosion intensity (controls particle dispersion)
 
-## Learn More
+## 📄 License
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+MIT License - Free to use and modify
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 👨‍💻 Author
 
-### Code Splitting
+**CowdingPows** - Student Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*This is a fun learning project that demonstrates combining creative programming with interactive technology. Suggestions and improvements are welcome!*
